@@ -1,6 +1,6 @@
 # Generative AI for Engineers: labs
 
-The hands-on lab for the Generative AI for Engineers video series. Watch a lesson, then run the same calls yourself in Python.
+The hands-on labs for the Generative AI for Engineers video series, Modules 1 to 6. Watch a lesson, then run the same calls yourself in Python.
 
 - **Videos:** [playlist on YouTube](https://www.youtube.com/playlist?list=PLUK2bm8OZsv4)
 - **Full course:** [Gennoor Learning Studio](https://www.gennoor.com/studio/genai-eng)
@@ -8,19 +8,31 @@ The hands-on lab for the Generative AI for Engineers video series. Watch a lesso
 ## Start here
 
 1. Select **Code**, then **Download ZIP**, and unpack it. Where a guide says `GENAI-ENG Labs`, it means this folder.
-2. Follow the [guides](guides) in order: OpenAI key, Python and VS Code, virtual environment, `.env` file.
-3. Open [labs/lab-01](labs/lab-01): read the lab guide, then run `lab.ipynb` from top to bottom.
+2. Follow the [guides](guides) in order: OpenAI key, Python and VS Code, virtual environment, `.env` file. The Tavily key (guide 02) is needed for Lab 13 only.
+3. Open [labs/lab-01](labs/lab-01): read the lab guide, then run `lab.ipynb` from top to bottom. Then go on module by module, in the order of the table below.
 
-## The lab
+## The labs
 
-| Lab | You learn | Files |
-|---|---|---|
-| [1](labs/lab-01) | One model call, taken apart: messages, tokens, temperature, personas, two-step prompts and chat memory | [Guide](labs/lab-01/Lab%2001%20-%20Guide.md), [notebook](labs/lab-01/lab.ipynb) |
+| Module | Lab | You learn | Files |
+|---|---|---|---|
+| 1. Talk to a model | [1](labs/lab-01) | One model call, taken apart: messages, tokens, temperature, personas, two-step prompts and chat memory | [Guide](labs/lab-01/Lab%2001%20-%20Guide.md), [notebook](labs/lab-01/lab.ipynb) |
+| 2. Prompt engineering patterns | [2](labs/lab-02) | Prompts that give the same shape every time: few-shot examples, step-by-step working, JSON mode and a small router | [Guide](labs/lab-02/Lab%2002%20-%20Guide.md), [notebook](labs/lab-02/lab.ipynb) |
+| 2. Prompt engineering patterns | [15](labs/lab-15) | JSON mode in real use cases: meeting notes, an email signature and a request turned into checked fields | [Guide](labs/lab-15/Lab%2015%20-%20Guide.md), [notebook](labs/lab-15/lab.ipynb) |
+| 3. Evaluate LLM output | [3](labs/lab-03) | Measure the answer, do not guess: a rubric, a model as judge, time and cost of a call, accuracy, precision and recall | [Guide](labs/lab-03/Lab%2003%20-%20Guide.md), [notebook](labs/lab-03/lab.ipynb) |
+| 4. Generate, review, decide | [4](labs/lab-04) | Write, review, then decide: a writer, a judge, a quality gate, one revision and a release check | [Guide](labs/lab-04/Lab%2004%20-%20Guide.md), [notebook](labs/lab-04/lab.ipynb) |
+| 5. Tools, structured output and LangChain | [5](labs/lab-05) | Function calling, a Pydantic schema check and a LangChain chain | [Guide](labs/lab-05/Lab%2005%20-%20Guide.md), [notebook](labs/lab-05/lab.ipynb) |
+| 5. Tools, structured output and LangChain | [13](labs/lab-13) | A live web search tool: the model asks, your code runs the search with Tavily | [Guide](labs/lab-13/Lab%2013%20-%20Guide.md), [notebook](labs/lab-13/lab.ipynb) |
+| 5. Tools, structured output and LangChain | [14](labs/lab-14) | Pydantic for LLM apps: the gatekeeper between the model's text and your code | [Guide](labs/lab-14/Lab%2014%20-%20Guide.md), [notebook](labs/lab-14/lab.ipynb) |
+| 6. Orchestrate with LangGraph | [6](labs/lab-06) | Your first graph: state, nodes, edges, a loop and a pause for a person's approval | [Guide](labs/lab-06/Lab%2006%20-%20Guide.md), [notebook](labs/lab-06/lab.ipynb) |
+| 6. Orchestrate with LangGraph | [16](labs/lab-16) | Why LangGraph: one incident with chains only, then the same workflow as a graph. Do it after Lab 6 | [Guide](labs/lab-16/Lab%2016%20-%20Guide.md), [notebook](labs/lab-16/lab.ipynb) |
+
+Labs 13, 14 and 15 also have pictures in their folders that sum up the idea on one page.
 
 ## Good to know
 
-- The lab makes about twelve small calls to `gpt-4o-mini` and costs well under one cent.
-- Your key goes in `.env`, never in a notebook. `.env` is never uploaded: `.gitignore` keeps it out.
-- The guides mention a Tavily key, LangSmith and later labs. Lab 1 needs none of them; they belong to the full course.
+- Every lab uses `gpt-4o-mini` with small inputs. Most make about eight to fourteen calls and cost well under one cent each.
+- Lab 13 also needs a Tavily key and makes five web searches. Live results change every day, so your numbers will differ.
+- Your keys go in `.env`, never in a notebook. `.env` is never uploaded: `.gitignore` keeps it out.
+- The guides mention LangSmith and later labs. Labs 1 to 6 do not need LangSmith; it and Modules 7 to 12 belong to the full course on the [Gennoor Learning Studio](https://www.gennoor.com/studio/genai-eng).
 
 © Gennoor Tech. Use these files for your own learning. Please do not resell or republish them.
