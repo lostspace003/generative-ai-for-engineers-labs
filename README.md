@@ -28,6 +28,23 @@ The hands-on labs for the Generative AI for Engineers video series, Modules 1 to
 
 Labs 13, 14 and 15 also have pictures in their folders that sum up the idea on one page.
 
+## Which video goes with which lab
+
+The module video shows every lesson of the lab in order. The topic videos are shorter and cover one subject each. [Modules 1 to 6 in one video](https://youtu.be/ZOqL3Kc7cgE).
+
+| Lab | Module video | Topic videos |
+|---|---|---|
+| 1 | [Module 1](https://youtu.be/LUjcwFW14TE) | [How LLMs Work: Tokens, Temperature, System Message](https://youtu.be/XnxaaES8p2A)<br>[Your First LLM App in Python: Call, Chain and Memory](https://youtu.be/GB-aF0HVVdk) |
+| 2 | [Module 2](https://youtu.be/PlIV3gcxl9Y) | [Prompt Patterns: Few-Shot, Chain of Thought, Persona, JSON](https://youtu.be/i4GZ8PpyeUU) |
+| 15 | [Module 2](https://youtu.be/PlIV3gcxl9Y) | In the module video |
+| 3 | [Module 3](https://youtu.be/Q93JmJjAE3Q) | [How to Evaluate an LLM: Rubric, Judge, Cost, Accuracy](https://youtu.be/_phEW7gXs1w) |
+| 4 | [Module 4](https://youtu.be/51NF9agBJPM) | [Build a Quality Gate for LLM Output in Python](https://youtu.be/itR7mYS6dKk) |
+| 5 | [Module 5](https://youtu.be/Ul1XU_tZBms) | [Function Calling and Pydantic: LLM Output You Can Trust](https://youtu.be/KClTH252wqM)<br>[LangChain for Engineers: Prompts, Tools and Chains](https://youtu.be/_xnFUCnwhMo) |
+| 13 | [Module 5](https://youtu.be/Ul1XU_tZBms) | In the module video |
+| 14 | [Module 5](https://youtu.be/Ul1XU_tZBms) | In the module video |
+| 6 | [Module 6](https://youtu.be/Rs5AQjxNdnw) | [LangGraph Step by Step: Branch, Loop, Human Approval](https://youtu.be/jf4h8bO6Crk) |
+| 16 | [Module 6](https://youtu.be/Rs5AQjxNdnw) | In the module video |
+
 ## Good to know
 
 - Every lab uses `gpt-4o-mini` with small inputs. Most make about eight to fourteen calls and cost well under one cent each.
